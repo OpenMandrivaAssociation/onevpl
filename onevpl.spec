@@ -8,7 +8,7 @@
 %define oname oneVPL
 
 Name:           onevpl
-Version:        2.16.0
+Version:        2.17.0
 Release:        1
 Summary:        oneAPI Video Processing Library (oneVPL) dispatcher, tools, and examples
 License:        MIT
@@ -65,7 +65,7 @@ the oneAPI Video Processing Library (oneVPL) dispatcher
 #This package contains python interfaces to %{name}.
 
 %prep
-%autosetup -p1 -n libvpl-%{version}
+%autosetup -p1 -n libvpl-2.17.0
 
 %build
 %cmake  \
